@@ -1690,10 +1690,10 @@ button {
   --reveal-x: -999px;
   --reveal-y: -999px;
   aspect-ratio: 933 / 1400;
-  height: calc(100% - 64px);
+  height: calc(100% - 20px);
   animation: 1s both fade;
   position: absolute;
-  bottom: -40px;
+  bottom: -60px;
   left: 50%;
   transform: translate(-50%);
   isolation: isolate;
